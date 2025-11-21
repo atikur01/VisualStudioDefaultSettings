@@ -1,0 +1,2 @@
+# VisualStudioDefaultSettings
+VisualStudioDefaultSettings Backup
